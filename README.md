@@ -60,8 +60,6 @@ App will open at:
 
 http://localhost:8501
 
-🖼 Example Output
-🔍 Prediction
 
 Functional or Defective
 
@@ -76,8 +74,14 @@ Blue → low importance
 
 
 Useful for explainability and defect localization.
+Example Output:
+<img width="632" height="928" alt="image" src="https://github.com/user-attachments/assets/a894e5ed-74ab-4bec-a478-463ea276b6c5" />
 
-📊 Dataset Used
+<img width="723" height="898" alt="image" src="https://github.com/user-attachments/assets/4f6b4d65-e1a9-464c-a619-b0df2cae2f9e" />
+
+
+
+📊 Dataset Used:"https://www.kaggle.com/datasets/philanoe/defective-solar-cells-electroluminescence-images"
 
 The model was trained on publicly available Electroluminescence (EL) solar cell images, containing:
 
@@ -105,5 +109,6 @@ Add more classes (e.g., hotspots, broken fingers, PID, etc.)
 ✨ Author
 
 Nitish Prasad Shukla
+
 Solar Micro-Crack Detection Project
 GitHub: https://github.com/NitishPrasadShukla
