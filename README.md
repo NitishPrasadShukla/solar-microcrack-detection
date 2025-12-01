@@ -1,3 +1,12 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue.svg)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.15-FF6F00.svg)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.51-FF4B4B.svg)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.9.0-green.svg)
+![Model](https://img.shields.io/badge/Model-MobileNetV2-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Last Commit](https://img.shields.io/github/last-commit/NitishPrasadShukla/solar-microcrack-detection)
+![Stars](https://img.shields.io/github/stars/NitishPrasadShukla/solar-microcrack-detection?style=social)
+
 🟦 Solar Panel Micro-Crack Detection using CNN + Grad-CAM + Streamlit
 
 This project detects micro-cracks in solar panels using Electroluminescence (EL) images.
